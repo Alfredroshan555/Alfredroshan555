@@ -1,5 +1,5 @@
 # 💫 Alfred Roshan
-Senior Full-Stack Engineer with 5 years of experience building scalable web applications. Currently at Experion Technologies, specializing in React, Node.js, and TypeScript across the entire stack.
+Senior Full-Stack Engineer with 7+ years of experience building scalable web applications. Currently at Experion Technologies, specializing in React, Node.js, and TypeScript across the entire stack.
 🚀 What I do:
 
 Build responsive UIs with React, Next.js, Angular, and Vue.js
