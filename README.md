@@ -1,5 +1,5 @@
 # 💫 Alfred Roshan
-Senior Full-Stack Engineer with 7+ years of experience building scalable web applications. Currently at Experion Technologies, specializing in React, Node.js, and TypeScript across the entire stack.
+Senior Full-Stack Engineer with 10 years of experience building scalable AI powered web applications. Currently at Experion Technologies, specializing in React, Node.js, and TypeScript across the entire stack. Founder of Firestack.in, an Agentic Software Studio for start-ups and businesses.
 🚀 What I do:
 
 Build responsive UIs with React, Next.js, Angular, and Vue.js
