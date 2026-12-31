@@ -11,7 +11,7 @@ Senior Full-Stack & AI Engineer with 10 years of experience building scalable, A
 💻 **Tech Stack:** 
 React · Next.js · Angular · Vue.js · TypeScript · Node.js · NestJS · Python · GraphQL · MongoDB · AWS · Firebase · AI Agents · LLMs
 
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/alfredroshan/) · [Portfolio](https://firestack.in) · Kochi, Kerala, India
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/alfredroshan/) · [Portfolio](https://alfred-roshan.netlify.app/) · Kochi, Kerala, India
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfredroshan/) 
